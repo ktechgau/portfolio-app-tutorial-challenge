@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Portfolio App</string>
+    <string name="business_card">This tutorial covered using Rows and Columns, Font manipulation, Centering, Use of Icons, Spacer and importing Images.</string>
+    <string name="business_card_date">November, 2026</string>
+    <string name="nav_button_one">Previous</string>
+    <string name="nav_button_two">Next</string>
+    <string name="next_keyboard">Description goes here - too lazy to type</string>
+    <string name="composequadrant">Description goes here - too lazy to type still!</string>
+</resources>
